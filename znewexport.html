@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       
+       let abc =' {"employees":['+
+           ' {"firstname":"zainab","lastname":"khan"},'+
+            '{"firstname":"sabika","lastname":"khan"},'+
+            '{"firstname":"shahina","lastname":"khan"}] }';
+            const obj =JSON.parse(abc);
+            for( c=0;c<3;c++){
+                console.log(obj.employees[c].firstname,obj.employees[c].lastname);
+                
+            }
+        
+      
+    </script>
+</body>
+</html>

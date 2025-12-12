@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Javascript Module</h2>
+    <p id="demo"></p>
+    <script type="module">
+        import {name,age} from "./person.js";
+        let text = "my name is" + name +"i am "+age +".";
+         document.getElementById("demo").innerHTML = text;
+
+
+
+
+
+          const message =()=>{
+            const name = "zainab";
+               const age = 28;
+              return name + 'is' + age + 'year old';
+        };
+        //  export default message;
+        console.log(message());
+
+
+    </script>
+</body>
+</html>
